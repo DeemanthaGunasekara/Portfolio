@@ -37,9 +37,13 @@ export const metadata: Metadata = {
   verification: {
     google: "s9Q50xFBIIDlhlNI8x6_5t6HYVCdiMdNdVu3lyzcQzQ",
   },
-  icons: {
-    icon: "/icon.svg",
-    apple: "/icon.svg",
+    icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon.png", type: "image/png", sizes: "192x192" },
+      { url: "/favicon.ico", sizes: "48x48" },
+    ],
+    apple: "/icon.png",
   },
   openGraph: {
     type: "website",
