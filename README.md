@@ -16,7 +16,7 @@
 
 ## 📸 Overview
 
-A modern personal portfolio designed from scratch in **Figma** and built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**. 
+A modern personal portfolio designed from **Figma** and built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**. 
 
 This site serves as a central hub showcasing my technical projects, software engineering background, cloud & microservices platforms, and embedded robotics work as an Information Technology undergraduate at the **University of Moratuwa, Sri Lanka**.
 
